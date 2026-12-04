@@ -2,105 +2,21 @@
  "date": "2026-12-04",
  "stocks": [
   {
-   "name": "台積電",
-   "code": "2330",
-   "channels": [
-    "股癌",
-    "游庭皓"
-   ],
-   "advantage": "身為半導體供應鏈關鍵角色，受惠於 AI 需求成長。",
-   "claims": [],
-   "narrative": [
-    "AI 需求持續，部分區域面臨供應缺口。",
-    "AI 發展潛力大。",
-    "AI 發展將因電力短缺而延後，而非需求消失。"
-   ]
-  },
-  {
-   "name": "Nvidia",
-   "code": "",
-   "channels": [
-    "股癌",
-    "游庭皓",
-    "M觀點",
-    "財女珍妮"
-   ],
-   "advantage": "為 AI 產業的關鍵硬體供應商，受惠於 AI 需求成長。",
-   "claims": [],
-   "narrative": [
-    "AI 需求持續，部分區域面臨供應缺口。",
-    "AI 發展潛力大。",
-    "Nvidia 股價基於基本面合理。",
-    "AI 潛在破解加密技術。",
-    "AI 發展進入 Recursive Self Improvement (RSI) 階段，將大幅加速產業進步與企業獲利。"
-   ]
-  },
-  {
-   "name": "Bloom Energy",
+   "name": "HPE",
    "code": "",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "作為 SpaceX 資料中心的電力解決方案，受惠於太空 AI 算力發展。",
-   "claims": [],
-   "narrative": [
-    "作為 SpaceX 德州資料中心專案，作為電力解決方案。",
-    "獲 SpaceX 專案是受惠者，但具高波動性。"
-   ]
-  },
-  {
-   "name": "Google",
-   "code": "",
-   "channels": [
-    "股市隱者"
-   ],
-   "advantage": "為 CSP 廠，在 AI 發展中扮演重要角色。",
-   "claims": [
-    {
-     "type": "revenue_down",
-     "text": "連續兩季自由現金流為負"
-    }
-   ],
-   "narrative": [
-    "AI 產業資本支出遠超營收回報。",
-    "CSP 廠現金流轉負、債務激增。"
-   ]
-  },
-  {
-   "name": "Amazon",
-   "code": "",
-   "channels": [
-    "股市隱者"
-   ],
-   "advantage": "為 CSP 廠，在 AI 發展中扮演重要角色。",
-   "claims": [
-    {
-     "type": "revenue_down",
-     "text": "連續兩季自由現金流為負"
-    }
-   ],
-   "narrative": [
-    "AI 產業資本支出遠超營收回報。",
-    "CSP 廠現金流轉負、債務激增。"
-   ]
-  },
-  {
-   "name": "Oracle",
-   "code": "",
-   "channels": [
-    "股市隱者"
-   ],
-   "advantage": "為 AI 服務商，但財政狀況惡化為潛在風險點。",
+   "advantage": "有成長前景且估值低，可能受惠於後量子加密趨勢。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "發債利率飆升至 7-8%"
+     "text": "認為 HPE 有成長前景"
     }
    ],
    "narrative": [
-    "Oracle 的財政狀況惡化是潛在的 AI 股災引爆點。",
-    "其負面影響恐連動擴散至整體 AI 供應鏈。",
-    "Oracle 恐難以負荷其資本支出和債務。"
+    "可能受惠於後量子加密趨勢",
+    "估值低"
    ]
   }
  ]
