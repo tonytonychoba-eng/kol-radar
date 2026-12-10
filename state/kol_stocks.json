@@ -1,103 +1,40 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "stocks": [
   {
-   "name": "美超微",
+   "name": "NVIDIA",
    "code": "",
    "channels": [
-    "游庭皓"
+    "游庭皓",
+    "財女珍妮"
    ],
-   "advantage": "身為AI晶片供應鏈的一員，受惠於AI發展。",
-   "claims": [],
+   "advantage": "財報優於預期，最壞時間點可能已過，股價有支撐。",
+   "claims": [
+    {
+     "type": "revenue_up",
+     "text": "財報營收年增一倍"
+    },
+    {
+     "type": "revenue_up",
+     "text": "EPS 優於預期"
+    }
+   ],
    "narrative": [
-    "面臨出口管制壓力",
-    "受惠於AI發展"
+    "AI 產業發展消耗現金流",
+    "認為 NVIDIA 最壞時間點已過",
+    "股價處於合理價格"
    ]
   },
   {
-   "name": "華碩",
-   "code": "",
-   "channels": [
-    "游庭皓"
-   ],
-   "advantage": "身為AI晶片供應鏈的一員，受惠於AI發展。",
-   "claims": [],
-   "narrative": [
-    "面臨出口管制壓力",
-    "受惠於AI發展"
-   ]
-  },
-  {
-   "name": "仁寶",
-   "code": "",
-   "channels": [
-    "游庭皓"
-   ],
-   "advantage": "身為AI晶片供應鏈的一員，受惠於AI發展。",
-   "claims": [],
-   "narrative": [
-    "面臨出口管制壓力",
-    "受惠於AI發展"
-   ]
-  },
-  {
-   "name": "技嘉",
-   "code": "",
-   "channels": [
-    "游庭皓"
-   ],
-   "advantage": "身為AI晶片供應鏈的一員，受惠於AI發展。",
-   "claims": [],
-   "narrative": [
-    "面臨出口管制壓力",
-    "受惠於AI發展"
-   ]
-  },
-  {
-   "name": "Cloudflare",
+   "name": "美光",
    "code": "",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "受惠於後量子加密標準升級與AI安全需求。",
+   "advantage": "因 Chips 法案限制解除，宣布加強股東回饋。",
    "claims": [],
    "narrative": [
-    "提前升級計畫",
-    "股價已高，需留意風險",
-    "AI可能顛覆資安產業",
-    "現階段買入太貴但未來有機會"
-   ]
-  },
-  {
-   "name": "CrowdStrike",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於後量子加密標準升級與AI安全需求。",
-   "claims": [],
-   "narrative": [
-    "股價已高，需留意風險",
-    "AI可能顛覆資安產業",
-    "Michael Burry放空CrowdStrike",
-    "Burry認為股價營收比過高導致潛在報酬不高",
-    "現階段買入太貴但未來有機會"
-   ]
-  },
-  {
-   "name": "Palo Alto",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於後量子加密標準升級與AI安全需求。",
-   "claims": [],
-   "narrative": [
-    "股價已高，需留意風險",
-    "AI可能顛覆資安產業",
-    "Michael Burry放空Palo Alto",
-    "Burry認為股價營收比過高導致潛在報酬不高",
-    "現階段買入太貴但未來有機會"
+    "加強股東回饋"
    ]
   }
  ]
