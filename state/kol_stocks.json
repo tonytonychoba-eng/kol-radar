@@ -1,40 +1,179 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "stocks": [
   {
-   "name": "NVIDIA",
+   "name": "Nvidia",
    "code": "",
    "channels": [
     "游庭皓",
+    "財報狗",
     "財女珍妮"
    ],
-   "advantage": "財報優於預期，最壞時間點可能已過，股價有支撐。",
+   "advantage": "AI 產業龍頭，是 AI 基礎建設的核心",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "財報營收年增一倍"
-    },
-    {
-     "type": "revenue_up",
-     "text": "EPS 優於預期"
+     "text": "Nvidia 財報揭露合作夥伴面臨募資延遲"
     }
    ],
    "narrative": [
-    "AI 產業發展消耗現金流",
-    "認為 NVIDIA 最壞時間點已過",
-    "股價處於合理價格"
+    "Nvidia 股價回吐",
+    "Nvidia 成為完美目標",
+    "Nvidia 準時提交財報",
+    "作者對 Adobe 評價為價值陷阱，建議若要超底可考慮 Nvidia"
    ]
   },
   {
-   "name": "美光",
+   "name": "鴻海",
+   "code": "2317",
+   "channels": [
+    "游庭皓"
+   ],
+   "advantage": "AI 伺服器供應鏈之一",
+   "claims": [],
+   "narrative": [
+    "AI 伺服器（鴻海...）"
+   ]
+  },
+  {
+   "name": "華碩",
+   "code": "2357",
+   "channels": [
+    "游庭皓"
+   ],
+   "advantage": "AI 伺服器供應鏈之一",
+   "claims": [],
+   "narrative": [
+    "AI 伺服器（華碩...）"
+   ]
+  },
+  {
+   "name": "技嘉",
+   "code": "2376",
+   "channels": [
+    "游庭皓"
+   ],
+   "advantage": "AI 伺服器供應鏈之一",
+   "claims": [],
+   "narrative": [
+    "AI 伺服器（技嘉...）"
+   ]
+  },
+  {
+   "name": "微星",
+   "code": "2377",
+   "channels": [
+    "游庭皓"
+   ],
+   "advantage": "AI 伺服器供應鏈之一",
+   "claims": [],
+   "narrative": [
+    "AI 伺服器（微星...）"
+   ]
+  },
+  {
+   "name": "廣達",
+   "code": "2382",
+   "channels": [
+    "游庭皓"
+   ],
+   "advantage": "AI 伺服器供應鏈之一",
+   "claims": [],
+   "narrative": [
+    "AI 伺服器（廣達...）"
+   ]
+  },
+  {
+   "name": "台積電",
+   "code": "2330",
+   "channels": [
+    "游庭皓",
+    "財報狗"
+   ],
+   "advantage": "半導體龍頭，生產 AI 相關晶片",
+   "claims": [],
+   "narrative": [
+    "半導體（台積電）",
+    "台積電 ADR 下跌",
+    "台積電（伺服器任務）"
+   ]
+  },
+  {
+   "name": "長華",
+   "code": "8080",
+   "channels": [
+    "財報狗"
+   ],
+   "advantage": "半導體產業中的一環",
+   "claims": [
+    {
+     "type": "revenue_down",
+     "text": "長華 (產量延遲)"
+    }
+   ],
+   "narrative": [
+    "半導體/電子：長華 (產量延遲)"
+   ]
+  },
+  {
+   "name": "宏碁",
+   "code": "2353",
+   "channels": [
+    "財報狗"
+   ],
+   "advantage": "電子產品供應鏈，受出貨順序調整影響",
+   "claims": [
+    {
+     "type": "revenue_up",
+     "text": "宏碁 (出貨順序調整)"
+    }
+   ],
+   "narrative": [
+    "半導體/電子：宏碁 (出貨順序調整)"
+   ]
+  },
+  {
+   "name": "力積電",
+   "code": "6770",
+   "channels": [
+    "財報狗"
+   ],
+   "advantage": "記憶體製造商",
+   "claims": [
+    {
+     "type": "revenue_up",
+     "text": "力積電 (POTP)"
+    }
+   ],
+   "narrative": [
+    "記憶體：力積電 (POTP)"
+   ]
+  },
+  {
+   "name": "微軟",
    "code": "",
+   "channels": [
+    "M觀點",
+    "財女珍妮"
+   ],
+   "advantage": "透過平台化策略整合多方模型，提供具成本效益的 AI 解決方案，搶攻企業市場",
+   "claims": [],
+   "narrative": [
+    "微軟的 AI 戰略是透過整合多方模型提供具成本效益的解決方案，而非追求最尖端模型。",
+    "微軟 AI 戰略將獲成功",
+    "軟體（Adobe、微軟）"
+   ]
+  },
+  {
+   "name": "博通",
+   "code": "AVGO",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "因 Chips 法案限制解除，宣布加強股東回饋。",
+   "advantage": "AI 供應鏈中的半導體公司",
    "claims": [],
    "narrative": [
-    "加強股東回饋"
+    "半導體（Nvidia、博通）"
    ]
   }
  ]
