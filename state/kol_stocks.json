@@ -1,24 +1,134 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "stocks": [
   {
-   "name": "安碁資訊",
+   "name": "甲骨文",
    "code": "",
    "channels": [
-    "財報狗"
+    "游庭皓",
+    "財女珍妮"
    ],
-   "advantage": "在資安需求持續成長的趨勢下，營收及案件需求顯著成長。",
+   "advantage": "雲端營收成長強勁。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "安碁資訊營收及案件需求顯著成長"
+     "text": "營收年增38%，雲端營收年增80%"
+    },
+    {
+     "type": "revenue_up",
+     "text": "雲端營收年增 80%"
     }
    ],
    "narrative": [
-    "AI 成為資安攻防的關鍵，企業應積極應對",
-    "AI 偵測速度遠超人力",
-    "台灣企業應加強資安投入"
+    "巨額資本支出導致融資風險升高",
+    "AI 產業發展存在資源浪費和過度投資的疑慮"
    ]
+  },
+  {
+   "name": "Nvidia",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": null,
+   "claims": [],
+   "narrative": [
+    "股價受分析師預期下修影響"
+   ]
+  },
+  {
+   "name": "美光",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": null,
+   "claims": [],
+   "narrative": [
+    "股價受分析師預期下修影響"
+   ]
+  },
+  {
+   "name": "博通",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "相對抗跌。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "Apple",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": null,
+   "claims": [],
+   "narrative": [
+    "因隱私問題延後推出新功能"
+   ]
+  },
+  {
+   "name": "Google",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "有 AI 佈局。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "Microsoft",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "有 AI 佈局。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "Meta",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "有 AI 佈局。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "神達",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "最直接受惠於甲骨文資料中心佈局。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "鴻海",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "與甲骨文有訂單關係，但客戶分散。",
+   "claims": [],
+   "narrative": []
+  },
+  {
+   "name": "廣達",
+   "code": "",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "與甲骨文有訂單關係，但客戶分散。",
+   "claims": [],
+   "narrative": []
   }
  ]
 }
