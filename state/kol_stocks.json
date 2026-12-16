@@ -1,134 +1,86 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "stocks": [
   {
-   "name": "甲骨文",
-   "code": "",
+   "name": "Nvidia",
+   "code": "NVDA",
    "channels": [
+    "股癌",
     "游庭皓",
     "財女珍妮"
    ],
-   "advantage": "雲端營收成長強勁。",
+   "advantage": "在 AI 領域具有強勢地位。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "營收年增38%，雲端營收年增80%"
-    },
-    {
-     "type": "revenue_up",
-     "text": "雲端營收年增 80%"
+     "text": "Nvidia 在 AI 領域的強勢"
     }
    ],
    "narrative": [
-    "巨額資本支出導致融資風險升高",
-    "AI 產業發展存在資源浪費和過度投資的疑慮"
+    "利用 AI 發展過快的恐懼鞏固領先地位",
+    "股價便宜，但仍有不確定性，建議分批佈局"
    ]
   },
   {
-   "name": "Nvidia",
-   "code": "",
+   "name": "AMD",
+   "code": "AMD",
    "channels": [
+    "股癌",
     "財女珍妮"
    ],
    "advantage": null,
-   "claims": [],
-   "narrative": [
-    "股價受分析師預期下修影響"
-   ]
-  },
-  {
-   "name": "美光",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": null,
-   "claims": [],
-   "narrative": [
-    "股價受分析師預期下修影響"
-   ]
-  },
-  {
-   "name": "博通",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "相對抗跌。",
    "claims": [],
    "narrative": []
   },
   {
-   "name": "Apple",
-   "code": "",
+   "name": "Oracle",
+   "code": "ORCL",
    "channels": [
+    "股癌",
     "財女珍妮"
    ],
    "advantage": null,
-   "claims": [],
-   "narrative": [
-    "因隱私問題延後推出新功能"
-   ]
-  },
-  {
-   "name": "Google",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "有 AI 佈局。",
    "claims": [],
    "narrative": []
   },
   {
    "name": "Microsoft",
-   "code": "",
+   "code": "MSFT",
    "channels": [
-    "財女珍妮"
+    "股癌"
    ],
-   "advantage": "有 AI 佈局。",
+   "advantage": null,
    "claims": [],
    "narrative": []
   },
   {
-   "name": "Meta",
-   "code": "",
+   "name": "Amazon",
+   "code": "AMZN",
    "channels": [
+    "股癌",
     "財女珍妮"
    ],
-   "advantage": "有 AI 佈局。",
+   "advantage": null,
    "claims": [],
    "narrative": []
   },
   {
-   "name": "神達",
-   "code": "",
+   "name": "Cloudflare",
+   "code": "NET",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "最直接受惠於甲骨文資料中心佈局。",
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "鴻海",
-   "code": "",
-   "channels": [
-    "財女珍妮"
+   "advantage": "從 CDN、CDN 服務延伸至 AI 算力，被視為 AI Agent 普及的受惠股。",
+   "claims": [
+    {
+     "type": "revenue_up",
+     "text": "宣布與美國 AI 公司達成 86 億美元 CPU 基礎設施與雲端服務合約"
+    }
    ],
-   "advantage": "與甲骨文有訂單關係，但客戶分散。",
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "廣達",
-   "code": "",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "與甲骨文有訂單關係，但客戶分散。",
-   "claims": [],
-   "narrative": []
+   "narrative": [
+    "估值偏高，但預計 2027 年 PS ratio 約 27 倍是合理水位",
+    "建議分批部署"
+   ]
   }
  ]
 }
