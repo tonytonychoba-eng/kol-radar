@@ -1,85 +1,30 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "stocks": [
   {
-   "name": "Nvidia",
-   "code": "NVDA",
+   "name": "意法半導體",
+   "code": "",
    "channels": [
-    "股癌",
-    "游庭皓",
     "財女珍妮"
    ],
-   "advantage": "在 AI 領域具有強勢地位。",
-   "claims": [
-    {
-     "type": "revenue_up",
-     "text": "Nvidia 在 AI 領域的強勢"
-    }
-   ],
+   "advantage": "與 AWS 簽訂數十億美元合約，且有機會達到 20 倍本益比。",
+   "claims": [],
    "narrative": [
-    "利用 AI 發展過快的恐懼鞏固領先地位",
-    "股價便宜，但仍有不確定性，建議分批佈局"
+    "與 AWS 簽訂數十億美元合約",
+    "有機會達到 20 倍本益比"
    ]
   },
   {
-   "name": "AMD",
-   "code": "AMD",
-   "channels": [
-    "股癌",
-    "財女珍妮"
-   ],
-   "advantage": null,
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "Oracle",
-   "code": "ORCL",
-   "channels": [
-    "股癌",
-    "財女珍妮"
-   ],
-   "advantage": null,
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "Microsoft",
-   "code": "MSFT",
-   "channels": [
-    "股癌"
-   ],
-   "advantage": null,
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "Amazon",
-   "code": "AMZN",
-   "channels": [
-    "股癌",
-    "財女珍妮"
-   ],
-   "advantage": null,
-   "claims": [],
-   "narrative": []
-  },
-  {
-   "name": "Cloudflare",
-   "code": "NET",
+   "name": "美光",
+   "code": "",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "從 CDN、CDN 服務延伸至 AI 算力，被視為 AI Agent 普及的受惠股。",
-   "claims": [
-    {
-     "type": "revenue_up",
-     "text": "宣布與美國 AI 公司達成 86 億美元 CPU 基礎設施與雲端服務合約"
-    }
-   ],
+   "advantage": "與 Apple 簽訂 85 億美元協議，擴廠。",
+   "claims": [],
    "narrative": [
-    "估值偏高，但預計 2027 年 PS ratio 約 27 倍是合理水位",
-    "建議分批部署"
+    "與 Apple 簽訂 85 億美元協議",
+    "擴廠"
    ]
   }
  ]
