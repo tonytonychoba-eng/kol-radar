@@ -1,24 +1,4 @@
 {
- "date": "2026-12-24",
- "stocks": [
-  {
-   "name": "輝達",
-   "code": "NVDA",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "SpaceX 向其下達巨額晶片訂單，顯示 AI 算力需求強勁。",
-   "claims": [
-    {
-     "type": "revenue_up",
-     "text": "SpaceX 向輝達（NVDA）下達 2500 億美元的巨額晶片訂單"
-    }
-   ],
-   "narrative": [
-    "AI 算力需求強勁",
-    "加劇輝達客戶集中度風險",
-    "輝達毛利率可能面臨壓力"
-   ]
-  }
- ]
+ "date": "2026-12-25",
+ "stocks": []
 }
