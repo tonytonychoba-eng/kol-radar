@@ -1,24 +1,91 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "stocks": [
   {
-   "name": "Nvidia",
-   "code": "",
+   "name": "NVIDIA",
+   "code": "NVDA",
    "channels": [
-    "M觀點"
+    "財女珍妮"
    ],
-   "advantage": "透過 Nemotron 聯盟策略，聯合眾多 AI 公司共同開發開源模型，以分散市場，維持通用 GPU 需求，並補足在訓練資料和實戰回饋方面的不足。",
+   "advantage": "AI 發展主軸，營收獲利仍可觀。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "SpaceX 預計 2027 年向輝達採購 2500 億美元的 AI GPU"
+     "text": "營收獲利仍可觀"
     }
    ],
    "narrative": [
-    "輝達執行長黃仁勳宣布輝達將成為前沿 AI 模型公司",
-    "主持人認為輝達最終需要推出專門針對大型語言模型優化的特殊版 GPU 或類似 ASIC 的產品",
-    "主持人認為 Nemotron 聯盟的合作策略是正確的",
-    "主持人認為輝達的 Nemotron 4 聯盟的整體能力雖未必能達到 Opus 5.5，但在各別領域應用上有競爭力"
+    "AI 發展主軸",
+    "面臨成長趨緩、競爭加劇及出口管制等挑戰",
+    "股價可能面臨壓力"
+   ]
+  },
+  {
+   "name": "Micron",
+   "code": "MU",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "記憶體產業循環仍在。",
+   "claims": [
+    {
+     "type": "revenue_up",
+     "text": "產業循環仍在"
+    }
+   ],
+   "narrative": [
+    "面臨競爭加劇、價格壓力及需求變化"
+   ]
+  },
+  {
+   "name": "Google",
+   "code": "GOOG",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "受惠於 AI 變現、營運效率提升。",
+   "claims": [],
+   "narrative": [
+    "股價下跌因模型安全疑慮",
+    "受惠於 AI 變現、營運效率提升"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "code": "MSFT",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "受惠於 AI 變現、營運效率提升。",
+   "claims": [],
+   "narrative": [
+    "受惠於 AI 變現、營運效率提升"
+   ]
+  },
+  {
+   "name": "Accenture",
+   "code": "ACN",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "受惠於企業轉型升級需求。",
+   "claims": [],
+   "narrative": [
+    "有機會",
+    "受惠於企業轉型升級需求"
+   ]
+  },
+  {
+   "name": "IBM",
+   "code": "IBM",
+   "channels": [
+    "財女珍妮"
+   ],
+   "advantage": "受惠於企業轉型升級需求。",
+   "claims": [],
+   "narrative": [
+    "有機會",
+    "受惠於企業轉型升級需求"
    ]
   }
  ]
