@@ -1,92 +1,63 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "stocks": [
   {
-   "name": "NVIDIA",
-   "code": "NVDA",
+   "name": "EDA",
+   "code": "",
    "channels": [
-    "財女珍妮"
+    "股癌"
    ],
-   "advantage": "AI 發展主軸，營收獲利仍可觀。",
+   "advantage": "市場過度反應，公司營收、未交訂單仍創新高。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "營收獲利仍可觀"
+     "text": "公司營收、未交訂單仍創新高"
     }
    ],
    "narrative": [
-    "AI 發展主軸",
-    "面臨成長趨緩、競爭加劇及出口管制等挑戰",
-    "股價可能面臨壓力"
+    "被錯殺"
    ]
   },
   {
-   "name": "Micron",
-   "code": "MU",
+   "name": "半導體設備商",
+   "code": "",
+   "channels": [
+    "股癌"
+   ],
+   "advantage": "部分公司客戶已鎖定至 2030 年。",
+   "claims": [],
+   "narrative": [
+    "法說會內容未提及判斷情況",
+    "客戶已鎖定至 2030 年"
+   ]
+  },
+  {
+   "name": "散熱廠商",
+   "code": "",
+   "channels": [
+    "股癌"
+   ],
+   "advantage": "估值已落至便宜區間，若能繳出成長率，PEG ratio 顯得便宜。",
+   "claims": [],
+   "narrative": [
+    "估值已落至便宜區間",
+    "PEG ratio 顯得便宜"
+   ]
+  },
+  {
+   "name": "記憶體產業",
+   "code": "",
    "channels": [
     "財女珍妮"
    ],
-   "advantage": "記憶體產業循環仍在。",
+   "advantage": "獲利翻倍。",
    "claims": [
     {
      "type": "revenue_up",
-     "text": "產業循環仍在"
+     "text": "獲利翻倍"
     }
    ],
-   "narrative": [
-    "面臨競爭加劇、價格壓力及需求變化"
-   ]
-  },
-  {
-   "name": "Google",
-   "code": "GOOG",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於 AI 變現、營運效率提升。",
-   "claims": [],
-   "narrative": [
-    "股價下跌因模型安全疑慮",
-    "受惠於 AI 變現、營運效率提升"
-   ]
-  },
-  {
-   "name": "Microsoft",
-   "code": "MSFT",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於 AI 變現、營運效率提升。",
-   "claims": [],
-   "narrative": [
-    "受惠於 AI 變現、營運效率提升"
-   ]
-  },
-  {
-   "name": "Accenture",
-   "code": "ACN",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於企業轉型升級需求。",
-   "claims": [],
-   "narrative": [
-    "有機會",
-    "受惠於企業轉型升級需求"
-   ]
-  },
-  {
-   "name": "IBM",
-   "code": "IBM",
-   "channels": [
-    "財女珍妮"
-   ],
-   "advantage": "受惠於企業轉型升級需求。",
-   "claims": [],
-   "narrative": [
-    "有機會",
-    "受惠於企業轉型升級需求"
-   ]
+   "narrative": []
   }
  ]
 }
